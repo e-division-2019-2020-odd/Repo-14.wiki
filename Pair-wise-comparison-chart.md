@@ -1,6 +1,6 @@
 |Quality such as|Answer|objective|constraints|functions|
 |---------------|------|---------|-----------|---------|
-|1.Which type of walking not u need?|dog||✓|||
+|1.Which type of walking not u need?|dog|✓|||
 |2.What is the space given to this robot|||✓||
 |3.what should be the robot size|||✓||
 |4.were are you are using this robot||✓|||
@@ -12,8 +12,12 @@
 |10.The robot should be shock&water proof|||✓||
 |11.How much time you will give to me to complete this robot|||✓||
 
-## Identify the objectives by the users answers
-
+## Identify users objectives
+|Objectives|sl.no|
+|----------|-----|
+|1|which type of walking bot|
+|2|robot should have battery back|
+|3|were are you using the robot|
 
 
 
