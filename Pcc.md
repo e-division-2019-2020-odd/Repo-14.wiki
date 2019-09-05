@@ -1,4 +1,4 @@
-|Quality such as|Answer|objective|constraints|functions|
+* |Quality such as|Answer|objective|constraints|functions|
 |---------------|------|---------|-----------|---------|
 |1.Which type of walking not u need?|dog|✓|||
 |2.What is the space given to this robot for charging|sitting chair space||✓||
@@ -40,3 +40,5 @@
 * What is time are you giving to me
  
 ## 1.3Establish functions
+* The robot should be automatic or manual
+* The robot should controlled by voice control
