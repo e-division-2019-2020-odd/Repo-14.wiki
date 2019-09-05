@@ -12,6 +12,7 @@
 |10.The robot should be shock&water proof|||✓||
 |11.How much time you will give to me to complete this robot|||✓||
 
+## Identify the objectives by the users answers
 
 
 
