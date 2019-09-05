@@ -20,61 +20,7 @@
 |3|were are you using the robot|
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## pair wise comparison chart of objectives 
 |objectives|safety|user friendly|Affordable|maintenance free|score|
 |----------|------|-------------|----------|----------------|-----|
 |Safety    |x|0|0|0|0|
