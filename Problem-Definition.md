@@ -27,5 +27,3 @@
 |User friendly| 0|**| 1| 1| 2|
 |Affordable| 0| 1| **| 1| 2|
 |Maintenance| 0| 1| 0| **| 1|
-
-Rank the objectives in order of decreasing value of importance and the list is 
