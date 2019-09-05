@@ -29,7 +29,3 @@
 |Maintenance| 0| 1| 0| **| 1|
 
 Rank the objectives in order of decreasing value of importance and the list is 
-|1.Safety 
-2.User friendly 
-3.Affordable
-4.Maintenance 
