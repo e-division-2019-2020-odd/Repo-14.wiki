@@ -27,3 +27,10 @@
 |User friendly| 0|**| 1| 1| 2|
 |Affordable| 0| 1| **| 1| 2|
 |Maintenance| 0| 1| 0| **| 1|
+
+
+Rank the objectives of decreasing value of the list is
+1. Safety 
+2. User friendly
+3. Affordable 
+4. Maintenance
