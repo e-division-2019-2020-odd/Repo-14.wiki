@@ -12,7 +12,7 @@
 |10.The robot should be shock&water proof|yes it should be water&shock proof||✓||
 |11.How much time you will give to me to complete this robot|2monts||✓||
 
-## Identify users objectives
+## 1.1Identify users objectives
 |Objectives|sl.no|
 |----------|-----|
 |1|which type of walking bot|
@@ -20,7 +20,7 @@
 |3|were are you using the robot|
 
 
-## pair wise comparison chart of objectives 
+## 1.2 prioritize the identified design objectives 
 |objectives|safety|user friendly|Affordable|maintenance free|score|
 |----------|------|-------------|----------|----------------|-----|
 |Safety    |x|0|0|0|0|
@@ -33,3 +33,10 @@
 * Maintenance free
 * Affordable
 * Safety
+
+## 1.3 Identify constraints
+* What is space given to robot for charging
+* What should be the budget of robot
+* What is time are you giving to me
+ 
+## 1.3Establish functions
