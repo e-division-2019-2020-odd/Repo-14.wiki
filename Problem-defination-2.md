@@ -8,7 +8,7 @@
    |6.what will be your budget on this robot|4000-8000||✓||
    |7.How is the power cut in your area do you need any battery backup |yes I have more power cut I need battery backup|✓|||
    |8.should the robot be automatically are manually controlled|automatically|||✓|
-   |9.Robot should be maintenance free are not|maintenance free||✓||
+   |9.Robot should be maintenance free or not|maintenance free||✓||
    |10.The robot should be shock&water proof|yes it should be water&shock proof||✓||
    |11.How much time you will give to me to complete this robot|2monts||✓||
 
