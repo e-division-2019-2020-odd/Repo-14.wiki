@@ -13,8 +13,8 @@
    |11.How much time you will give to me to complete this robot|2monts||✓||
 
 ## 1.1Identify users objectives
-|Objectives|sl.no|
-|----------|-----|
+|Sl.no|objectives|
+|-----|----------|
 |1|which type of walking bot|
 |2|robot should have battery back|
 |3|were are you using the robot|
