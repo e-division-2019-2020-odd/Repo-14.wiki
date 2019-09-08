@@ -3,7 +3,7 @@
    |1.Which type of walking not u need?|dog|✓|||
    |2.What is the space given to this robot for charging|sitting chair space||✓||
    |3.what should be the robot size|a small dog of 3-4 years||✓||
-   |4.were you are using this robot|in garden|✓|||
+   |4.where you are using this robot|in garden|✓|||
    |5.How should the mission activation like voice control are something else|voice control|||✓|
    |6.what is the budget are you to spend on this robot|4000-8000||✓||
    |7.How is the power cut in your area do you need any battery backup |yes I have more power cut I need battery backup|✓|||
