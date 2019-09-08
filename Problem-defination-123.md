@@ -16,7 +16,7 @@
 |Sl.no|objectives|
 |-----|----------|
 |1|which type of walking bot|
-|2|robot should have battery back|
+|2|robot should have battery back up|
 |3|were are you using the robot|
 
 
