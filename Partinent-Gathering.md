@@ -10,7 +10,8 @@ Legged hexapod robots are programmable robots with six legs attached to the robo
 After confirming all the joints are glued properly, you can start the motor to test the Robot. In case you used a switch, turn on the switch and the motor start rotating. Due to the mechanical structure of the robot, the rotation of the motor’s shaft, transforms into a to and fro motion of the legs of the robot.
 
 Since the legs are placed at a different angle, when one leg is forward, the other leg is at the back and the rotating motor will cause them to change positions alternatively, and a walking motion is simulated.  
-Some of the important components of Robots are as follows:
+ 
+### Some of the important components of Robots are as follows:
 1. Manipulator:
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
 
