@@ -1,3 +1,7 @@
+*  Designers : Sushmita Goudar , Sneha Shet , Malatesh Kesari , Umesh M G , Adarsh Parashetti
+*  Client : Ashwin
+*  User : children
+
 |Quality such as|Answer|objective|constraints|functions|
    |---------------|------|---------|-----------|---------|
    |1.Which type of walking not you need?|dog|✓|||
