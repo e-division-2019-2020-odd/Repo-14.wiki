@@ -2,7 +2,7 @@
    |---------------|------|---------|-----------|---------|
    |1.Which type of walking not you need?|dog|✓|||
    |2.What is the space given to this robot for charging|sitting chair space||✓||
-   |3.what should be the robot size|a small dog of 3-4 years||✓||
+   |3.what should be the robot size|a small dog of 1-2 months||✓||
    |4.where you are using this robot|in garden|✓|||
    |5.How should the robot activation like voice control are something else|app control|||✓|
    |6.what will be your budget on this robot|4000-8000||✓||
