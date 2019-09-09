@@ -5,7 +5,11 @@ A bipedal robot is one in which terrestrial locomotion takes place with the help
 Hexapod walking robots have attracted considerable attention for several decades. Many studies have been carried out in research centers, universities and industries. However, only in the recent past have efficient walking machines been conceived, designed and built with performances that can be suitable for practical applications. This paper gives an overview of the state of the art on hexapod walking robots by referring both to the early design solutions and the most recent achievements. Careful attention is given to the main design issues and constraints that influence the technical feasibility and operation performance. A design procedure is outlined in order to systematically design a hexapod walking robot. In particular, the proposed design procedure takes into account the main features, such as mechanical structure and leg configuration, actuating and driving systems, payload, motion conditions, and walking gait. A case study is described in order to show the effectiveness and feasibility of the proposed design procedure.
 Legged hexapod robots are programmable robots with six legs attached to the robot body. The legs are controlled with a degree of autonomy so that the robot can move within its environments, to perform intended tasks. Hexapod robots can be suitable for terrestrial and space applications, and they can include features such as omnidirectional motion, variable geometry, good stability, access to diverse terrain, and fault tolerant locomotion .
 
+# Make the Robot Walk
+## Motor and Battery
+After confirming all the joints are glued properly, you can start the motor to test the Robot. In case you used a switch, turn on the switch and the motor start rotating. Due to the mechanical structure of the robot, the rotation of the motor’s shaft, transforms into a to and fro motion of the legs of the robot.
 
+Since the legs are placed at a different angle, when one leg is forward, the other leg is at the back and the rotating motor will cause them to change positions alternatively, and a walking motion is simulated.  
 Some of the important components of Robots are as follows:
 1. Manipulator:
 Just like the human arm, the robot consists of what is called a manipulator having several joints and links.
@@ -19,8 +23,109 @@ In the case of Human Beings the power for the movement of the arm, the palm and 
 
 4. The Controller: 
 The digital computer (both the hardware and the software) acts as a controller to the robot. The controller functions in a manner analogous to the human brain. With the help of this controller, the robot is able to carry out the assigned tasks. The controller directs and controls the movement of the Manipulator and the Endeffector. In other words, the controller controls the robot.
+Constructing the Walking Robot
+Motor and Battery
+The important part of this robot is the motor. I have used a 5V 150 rpm geared motor. To power this, I have used a small Li-po battery. You can use a switch in series with the battery and the motor but I have connected them directly.
 
-## Adavantages
+Make sure that the motor has a dual sided shaft, the small white plastic piece where you usually connect a wheel.
+
+Simple DIY Walking Robot Motor and Battery
+
+Also, I have fixed the battery on the back of the plastic casing of the motor so that it stays firm without wobbling.
+
+Getting the Popsicle Sticks Ready
+The next step is to take a bunch of ice cream sticks (popsicle sticks) and cut them into the following specified shapes and sizes.
+
+Simple DIY Walking Robot Popsicle Sticks Dimensions
+
+These numbers are just based on trial and error and you do not have to follow the exact specifications. Pierce holes at the center of both the 11cm sticks. Also, pierce holes on the 1.7cm sticks, not at the center but slightly off.
+
+Connecting Sticks to Motor
+Now, take the two 1.7cm sticks and connect them as shown below so that the pierced holes stay on the opposite ends. This is important to simulate the walking effect.
+
+Simple DIY Walking Robot Motor with Sticks
+
+Now take the 6.5cm stick and fix two rubber tubes as shown in the image. The legs pass through these rubber sleeves. Fix the 6.5cm stick to the motor as shown in the image.
+
+Simple DIY Walking Robot Motor Rubber Sleeve
+
+Building the Legs
+The next important step is to build the legs of the Walking Robot. Take the two 5cm sticks and fix the 7.5cm stick as shown below. This structure acts as the base of the leg.
+
+Simple DIY Walking Robot Base of Leg
+
+Now, for the actual leg part of the robot, take the 11cm long stick and fix it to the center of the base structure i.e. center of the 7.5cm stick.
+
+Simple DIY Walking Robot One Leg
+
+This whole structure makes one leg of the robot. Now, make an identical structure as the other leg using the similar sticks. This section completes the leg part of the robot.
+
+Simple DIY Walking Robot Two Legs
+
+Attaching the Legs to Motor
+Now take one leg structure and try to fix it to the motor. First, slide the open end of the leg into the rubber sleeve and at the center, where the earlier pierced holes meet, place a thumb pin or something similar to hold the leg onto the motor.
+
+The thumb pin also allows the leg structure to freely move at the pivot point.
+
+Simple DIY Walking Robot One Leg to Motor
+
+Now take the other leg structure and place it on the other side of the motor. The final structure looks something like this.
+
+Simple DIY Walking Robot Final Structure
+
+Make the Robot Walk
+After confirming all the joints are glued properly, you can start the motor to test the Robot. In case you used a switch, turn on the switch and the motor start rotating. Due to the mechanical structure of the robot, the rotation of the motor’s shaft, transforms into a to and fro motion of the legs of the robot.
+
+  The important part of this robot is the motor. I have used a 5V 150 rpm geared motor. To power this, I have used a small Li-po battery. You can use a switch in series with the battery and the motor but I have connected them directly.
+
+#Make sure that the motor has a dual sided shaft, the small white plastic piece where you usually connect a wheel.
+
+Simple DIY Walking Robot Motor and Battery 
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Motor-and-Battery.jpg)
+
+Also, I have fixed the battery on the back of the plastic casing of the motor so that it stays firm without wobbling.
+Getting the Popsicle Sticks Ready
+The next step is to take a bunch of ice cream sticks (popsicle sticks) and cut them into the following specified shapes and sizes.
+
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Popsicle-Sticks-Dimensions.jpg)
+
+These numbers are just based on trial and error and you do not have to follow the exact specifications. Pierce holes at the center of both the 11cm sticks. Also, pierce holes on the 1.7cm sticks, not at the center but slightly off.
+
+Connecting Sticks to Motor
+Now, take the two 1.7cm sticks and connect them as shown below so that the pierced holes stay on the opposite ends. This is important to simulate the walking effect.
+Now take the 6.5cm stick and fix two rubber tubes as shown in the image. The legs pass through these rubber sleeves. Fix the 6.5cm stick to the motor as shown in the image.
+
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Motor-with-Sticks.jpg)\
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Motor-Rubber-Sleeve.jpg)
+
+Building the Legs
+The next important step is to build the legs of the Walking Robot. Take the two 5cm sticks and fix the 7.5cm stick as shown below. This structure acts as the base of the leg.
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Base-of-Leg.jpg)
+
+Now, for the actual leg part of the robot, take the 11cm long stick and fix it to the center of the base structure i.e. center of the 7.5cm stick.
+
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-One-Leg.jpg) 
+
+This whole structure makes one leg of the robot. Now, make an identical structure as the other leg using the similar sticks. This section completes the leg part of the robot.
+
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Two-Legs.jpg)
+
+Attaching the Legs to Motor
+Now take one leg structure and try to fix it to the motor. First, slide the open end of the leg into the rubber sleeve and at the center, where the earlier pierced holes meet, place a thumb pin or something similar to hold the leg onto the motor.
+
+The thumb pin also allows the leg structure to freely move at the pivot point.
+
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-One-Leg-to-Motor.jpg)
+
+Now take the other leg structure and place it on the other side of the motor. The final structure looks something like this.
+
+![](https://www.electronicshub.org/wp-content/uploads/2019/05/Simple-DIY-Walking-Robot-Final-Structure.jpg)
+
+Make the Robot Walk
+After confirming all the joints are glued properly, you can start the motor to test the Robot. In case you used a switch, turn on the switch and the motor start rotating. Due to the mechanical structure of the robot, the rotation of the motor’s shaft, transforms into a to and fro motion of the legs of the robot.
+
+Since the legs are placed at a different angle, when one leg is forward, the other leg is at the back and the rotating motor will cause them to change positions alternatively, and a walking motion is simulated.  
+# Adavantages
 1. Humans fear robots
 Although this has nothing to do with robotics per se, it must be taken into account. Upon closer examination, we see that basically robots inspire two types of fear: firstly, that they could take over the world, and secondly, that they might take over our jobs.
 a. Robots might dominate the human species
@@ -72,5 +177,5 @@ Limitations
 
 The number of industrial robots has seen a dramatic increase over the years but there are still some limitations to the type of tasks they can perform. This is why we advise that companies liaise with automation companies prior to implementation to assess the various options available first. Sometimes a bespoke automated system may give a better of faster result than a robot. A robot does not have everything built into it so often the success or failure of an industrial robotic system depends on how well the surrounding systems are integrated e.g. grippers, vision systems, conveyor systems etc. Use only good trusted robot integrators to ensure optimum results.
 
-Conclusion
+## Conclusion
 Careful consideration and advice should be sought before investing in robots. The aim of this blog was to give you some insight into the aspects that should be considered before implementing industrial robots in your company, we hope it has been successful in doing so. If more guidance is required or you would like to find out more on the benefits of industrial robots and how they can best be applied to your project, contact our team of automation experts today.
