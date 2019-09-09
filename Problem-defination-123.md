@@ -1,4 +1,8 @@
-|Quality such as|Answer|objective|constraints|functions|
+* Designers : Sushmita Goudar , Sneha Shet , Malatesh Kesari , Umesh M G , Adarsh Parashetti
+* Client : Ashwin
+* Users : Children
+
+ |Quality such as|Answer|objective|constraints|functions|
    |---------------|------|---------|-----------|---------|
    |1.Which type of walking robot you need?|dog|✓|||
    |2.What is the space given to this robot for charging|sitting chair space||✓||
