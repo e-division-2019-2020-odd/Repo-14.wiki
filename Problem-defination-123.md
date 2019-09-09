@@ -1,6 +1,6 @@
 |Quality such as|Answer|objective|constraints|functions|
    |---------------|------|---------|-----------|---------|
-   |1.Which type of walking not u need?|dog|✓|||
+   |1.Which type of walking not you need?|dog|✓|||
    |2.What is the space given to this robot for charging|sitting chair space||✓||
    |3.what should be the robot size|a small dog of 3-4 years||✓||
    |4.where you are using this robot|in garden|✓|||
