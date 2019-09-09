@@ -3,7 +3,7 @@
    |1.Which type of walking not you need?|dog|✓|||
    |2.What is the space given to this robot for charging|sitting chair space||✓||
    |3.what should be the robot size|a small dog of 1-2 months||✓||
-   |4.where you are using this robot|in garden|✓|||
+   |4.where you are using this robot|in labs|✓|||
    |5.How should the robot activation like voice control are something else|app control|||✓|
    |6.what will be your budget on this robot|4000-8000||✓||
    |7.How is the power cut in your area do you need any battery backup |yes I have more power cut I need battery backup|✓|||
@@ -18,8 +18,8 @@
 |-----|----------|
 |1|which type of walking bot|
 |2|robot should have battery back up|
-|3|were are you using the robot|
-
+|3|where are you using the robot|
+|4|interactive or not with children|
 
 ## 1.2 prioritize the identified design objectives 
 |objectives|safety|user friendly|Affordable|maintenance free|score|
