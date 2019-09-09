@@ -11,6 +11,7 @@
    |9.Robot should be maintenance free or not|maintenance free||✓||
    |10.The robot should be shock&water proof|yes it should be water&shock proof||✓||
    |11.How much time you will give to me to complete this robot|2 months||✓||
+   
 
 ## 1.1Identify users objectives
 |Sl.no|objectives|
