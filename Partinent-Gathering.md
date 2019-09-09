@@ -126,9 +126,8 @@ Make the Robot Walk
 After confirming all the joints are glued properly, you can start the motor to test the Robot. In case you used a switch, turn on the switch and the motor start rotating. Due to the mechanical structure of the robot, the rotation of the motor’s shaft, transforms into a to and fro motion of the legs of the robot.
 
 Since the legs are placed at a different angle, when one leg is forward, the other leg is at the back and the rotating motor will cause them to change positions alternatively, and a walking motion is simulated. 
- 5. The Sensors: 
-ADVERTISEMENTS:
 
+ 5. The Sensors: 
 Without the data supplied by the sense organs, the brain would be incapable of intelligence. In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body. Thus, the fifth and the most important component of the robot is the set of sensors. Sensors are nothing but measuring instruments which measures quantities such as position, velocity, force, torque, proximity, temperature, etc.
 
 # Adavantages
