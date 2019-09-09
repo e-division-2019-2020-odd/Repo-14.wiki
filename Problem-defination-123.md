@@ -55,4 +55,4 @@ Based on the requirements of client design a walking bot which is able to intera
    1. sense any obstacles in way
 
 ## Problem definition version 1.3:
-Based on the requirements of client design a walking bot which is not so expensive so that it can be affordable. It should be within rs.4000. It should not harm user,user-friendly and easily controlled by user.It should be small in size so that it can be adjusted in a small place .it can resemble insect and it's weight should be as lesser as possible.it must contain backup system,free maintenance and also sense the obstacle in it's way. it should be semi automatic and it can be delivered within 2-3 months.
+Based on the requirements of client design a walking bot which is not so expensive so that it can be affordable. It should be within rs.4000. It should not harm user,user-friendly and easily controlled by user.It should be small in size so that it can be adjusted in a small place .it can resemble dog and it's weight should be as lesser as possible.it must contain backup system,free maintenance and also sense the obstacle in it's way. it should be semi automatic and it can be delivered within 2-3 months.
