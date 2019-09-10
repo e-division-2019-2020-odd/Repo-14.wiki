@@ -5,25 +5,25 @@
  |Quality such as|Answer|objective|constraints|functions|
    |---------------|------|---------|-----------|---------|
    |1.Which type of walking robot you need?|dog|✓|||
-   |2.What is the space given to this robot for charging|sitting chair space||✓||
+   |2.What is the space given to this robot for charging|sitting chair space?||✓||
    |3.What should be the robot size|a small dog of 1-2 months||✓||
-   |4.Where you are using this robot|in labs|✓|||
-   |5.How should the robot activation like voice control are something else|joystick controller|||✓|
-   |6.What will be your budget on this robot|4000-6000||✓||
-   |7.How is the power cut in your area do you need any battery backup |yes I have more power cut I need battery backup|✓|||
-   |8.Should the robot be automatically are manually controlled|semi-automatically|||✓|
-   |9.Robot should be maintenance free or not|maintenance free||✓||
-   |10.The robot should be shock&water proof|yes it should be water&shock proof||✓||
-   |11.How much time you will give to me to complete this robot|2 months||✓||
-   |12.Should the bot be interactive with children|yes it should be interactive with children|✓|||
+   |4.Where you are using this robot|in labs?|✓|||
+   |5.How should the robot activation like voice control are something else|joystick controller?|||✓|
+   |6.What will be your budget on this robot|4000-6000?||✓||
+   |7.How is the power cut in your area do you need any battery backup |yes I have more power cut I need battery backup?|✓|||
+   |8.Should the robot be automatically are manually controlled|semi-automatically?|||✓|
+   |9.Robot should be maintenance free or not|maintenance free?||✓||
+   |10.The robot should be shock&water proof|yes it should be water&shock proof?||✓||
+   |11.How much time you will give to me to complete this robot?|2 months||✓||
+   |12.Should the bot be interactive with children|yes it should be interactive with children?|✓|||
 
 ## 1.1Identify users objectives
-|Sl.no|objectives|
-|-----|----------|
-|1|which type of walking bot?|
-|2|Robot should have battery back up?|
-|3|where are you using the robot?|
-|4|Interactive or not with children?|
+|Sl.no|objectives|Answer|
+|-----|----------|------|
+|1|which type of walking bot?|Dog|
+|2|Robot should have battery back up?|yes|
+|3|where are you using the robot?|lab|
+|4|Interactive or not with children?|yes|
 
 ## 1.2 Prioritize The Identified Design Objectives 
 |objectives|safety|user friendly|affordable|maintenance free|score|
