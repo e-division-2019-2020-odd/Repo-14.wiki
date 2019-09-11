@@ -60,4 +60,4 @@ Based on the requirements of client design a walking bot which is able to intera
  |2|Should the robot be automatically are manually controlled?|Semi-automatically
 
 # Problem definition version 1.3 :
-Based on the requirements of client's design a walking bot which is not so expensive so that it can be affordable. It should be around Rs.4000. It should not harm the user,and easily controlled. It should be small in size so that it can be adjusted in a small place. The bot should resemble a dog of age 1-2 months. It should bevmaintenance free and also It should be semi automatic and it can be delivered within 2-3 months.
+Based on the requirements of client's design a walking bot which is not so expensive so that it can be affordable. It should be around Rs.4000. It should not harm the user,and easily controlled. It should be small in size so that it can be adjusted in a small place. The bot should resemble a dog of age 1-2 months. It should be maintenance free and also It should be semi automatic and it can be delivered within 2-3 months.
