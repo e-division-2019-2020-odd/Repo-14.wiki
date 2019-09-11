@@ -11,7 +11,7 @@
    |5.How should the robot activation like voice control are something else?|App controller|||✓|
    |6.What will be your budget on this robot?|4000-6000||✓||
    |7.Should the robot be automatically are manually controlled?|Semi-automatically|||✓|
-   |8.Robot should be maintenance free or not?|Maintenance free||✓||
+   |8.Robot should be maintenance free or not?|Maintenance free|✓|||
    |9.Should the robot be shock and water proof?|Yes it should be water and shock proof||✓||
    |10.How much time you will give to me to complete this robot?|2 months||✓||
    |11.Should the bot be interactive with children?|Yes it should be interactive with children|✓|||
