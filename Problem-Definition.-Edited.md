@@ -51,7 +51,7 @@
 |7|How much time you will give to me to complete this robot?|2 months|
 
 # Problem definition version 1.2 :
-Based on the requirements of client design a walking bot which is able to interact with children and as small as possible. And cost should be around Rs.4000 and it should be maintenance free, semi automatic and it's weight should be less.
+Based on the requirements of client design a walking bot which is able to interact with children and as small as possible.And cost should be around Rs.4000.It should be maintenance free, semi automatic and it's weight should be less.
 
 ##  1.3 Establish functions
  |Sl.no|Functions|Answers|
