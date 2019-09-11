@@ -55,6 +55,7 @@ Based on the requirements of client design a walking bot which is able to intera
 
 ##  1.3 Establish functions
  |Sl.no|Functions|Answers|
+ |-----|---------|-------|
  |1|How should the robot activation like voice control are something else?|App controller|
  |2|Should the robot be automatically are manually controlled?|Semi-automatically
 
