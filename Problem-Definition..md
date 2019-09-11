@@ -19,7 +19,7 @@
 ## 1.1 Identify users objectives:
  |Sl.no|Objectives|Answers|
  |-----|----------|-------|
- |1|How is the power cut in your area do you need any battery backup?|Yes I have more power cut I need battery backup|
+ |1|Robot should be maintenance free or not?|Maintenance free|
  |2|Should the bot be interactive with children?|Yes it should be interactive with children|
 
 ## 1.2 Prioritize The Identified Design Objectives 
