@@ -18,12 +18,12 @@
    |12.Should the bot be interactive with children?|yes it should be interactive with children|✓|||
 
 ## 1.1 Identify users objectives:
- |Objectives||Answers|
- |----------||-------|
- * Which type of walking robot you need?
- * Where you are using this robot?
- * How is the power cut in your area do you need any battery backup? 
- * Should the bot be interactive with children?
+ |Sl.no|Objectives|Answers|
+ |-----|----------|-------|
+ |1|Which type of walking robot you need?|Dog|
+ |2|Where you are using this robot?|In labs|
+ |3|How is the power cut in your area do you need any battery backup?|yes I have more power cut I need battery backup|
+ |4|Should the bot be interactive with children?|yes it should be interactive with children|
 
 ## 1.2 Prioritize The Identified Design Objectives 
 |Objectives|Safety|User friendly|Inexpensive|Maintenance free|Score|
