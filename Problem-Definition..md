@@ -18,10 +18,10 @@
    |12.Should the bot be interactive with children?|yes it should be interactive with children|✓|||
 
 ## 1.1 Identify users objectives:
- * Dog bot
- * It should have battery backup
- * Labs
- * It should be interactive
+ * Which type of walking robot you need?
+ * Where you are using this robot?
+ * How is the power cut in your area do you need any battery backup? 
+ * Should the bot be interactive with children?
 
 ## 1.2 Prioritize The Identified Design Objectives 
 |Objectives|Safety|User friendly|Inexpensive|Maintenance free|Score|
