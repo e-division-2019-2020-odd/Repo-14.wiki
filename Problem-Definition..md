@@ -37,21 +37,20 @@
 * Maintenance free
 * Inexpensive
 * Safety
-##  Problem definition version 1.1 :
+
+# Problem definition version 1.1 :
   Based on the needs of client design a walking bot which fulfills the need of client.It should be inexpensive and children must also be able to interact with bots and control their movements.And also bots must be as small as possible.
 
 ## 1.3 Identify constraints
  1. Budget
  1. Space and Size
  1. Time limit
-
-## Problem definition version 1.2 :
+# Problem definition version 1.2 :
 Based on the requirements of client design a walking bot which is able to interact with children and as small as possible. And cost should be around Rs.4000 and it should be maintenance free, semi automatic and it's weight should be less.
 
 ##  1.3 Establish functions
    1. User-friendly
    1. App controller
    1. Sense any obstacles in way
-
-## Problem definition version 1.3 :
+# Problem definition version 1.3 :
 Based on the requirements of client's design a walking bot which is not so expensive so that it can be affordable. It should be around Rs.4000. It should not harm the user,and easily controlled. It should be small in size so that it can be adjusted in a small place. The bot should resemble a dog of age 1-2 months. It must contain backup system,free maintenance and also sense the obstacle in it's way. It should be semi automatic and it can be delivered within 2-3 months.
