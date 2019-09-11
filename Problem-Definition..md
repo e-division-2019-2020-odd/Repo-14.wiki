@@ -18,6 +18,8 @@
    |12.Should the bot be interactive with children?|yes it should be interactive with children|✓|||
 
 ## 1.1 Identify users objectives:
+ |Objectives||Answers|
+ |----------||-------|
  * Which type of walking robot you need?
  * Where you are using this robot?
  * How is the power cut in your area do you need any battery backup? 
