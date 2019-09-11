@@ -9,7 +9,7 @@
    |3.What should be the robot size?|A small dog of 1-2 months||✓||
    |4.Where you are using this robot?|In labs|✓|||
    |5.How should the robot activation like voice control are something else?|App controller|||✓|
-   |6.What will be your budget on this robot?|4000-6000||✓||
+   |6.What will be your budget on this robot?|4000-5000||✓||
    |7.Should the robot be automatically are manually controlled?|Semi-automatically|||✓|
    |8.Robot should be maintenance free or not?|Maintenance free|✓|||
    |9.Should the robot be shock and water proof?|Yes it should be water and shock proof||✓||
@@ -45,7 +45,7 @@
 |-----|-----------|-------|
 |1|What is the space given to this robot for charging?|Sitting chair space|
 |2|What should be the robot size?|A small dog of 1-2 months|
-|3|What will be your budget on this robot?|4000-6000|
+|3|What will be your budget on this robot?|4000-5000|
 |4|Should the robot be shock and water proof?|Yes it should be water and shock proof|
 |5|How much time you will give to me to complete this robot?|2 months|
 
