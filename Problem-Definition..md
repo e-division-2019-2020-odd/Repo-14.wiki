@@ -17,13 +17,11 @@
    |11.How much time you will give to me to complete this robot?|2 months||✓||
    |12.Should the bot be interactive with children?|yes it should be interactive with children|✓|||
 
-## 1.1Identify users objectives
-|Sl.no|objectives|Answer|
-|-----|----------|------|
-|1|Dog bot|
-|2|Yes|
-|3|Labs|
-|4|It should be interactive|
+## 1.1Identify users objectives:
+ 1.Dog bot
+ 2.Yes should have battery backup
+ 3.Labs
+ 4.It should be interactive
 
 ## 1.2 Prioritize The Identified Design Objectives 
 |Objectives|Safety|User friendly|Inexpensive|Maintenance free|Score|
