@@ -19,9 +19,10 @@
 ## 1.1 Identify users objectives:
  |Sl.no|Objectives|Answers|
  |-----|----------|-------|
- |1|How is the power cut in your area do you need any battery backup?|Yes I have more power cut I need battery backup|
- |2|Should the bot be interactive with children?|Yes it should be interactive with children|
-
+ |1|Which type of walking robot you need?|Dog|
+ |2|Where you are using this robot?|In labs|
+ |3|How is the power cut in your area  do you need any battery backup|Yes I have more power cut I need battery backup|
+ |4|Should the bot be interactive with children?|Yes it should be interactive with children|
 ## 1.2 Prioritize The Identified Design Objectives 
 |Objectives|Safety|User friendly|Inexpensive|Maintenance free|Score|
 |----------|------|-------------|----------|----------------|-----|
@@ -42,13 +43,11 @@
 ## 1.3 Identify constraints
 |SL.no|Constraints|Answers|
 |-----|-----------|-------|
-|1|Which type of walking robot you need?|Dog|
-|2|What is the space given to this robot for charging?|Sitting chair space|
-|3|What should be the robot size?|A small dog of 1-2 months|
-|4|Where you are using this robot?|In labs|
-|5|What will be your budget on this robot?|4000-6000|
-|6|Should the robot be shock and water proof?|Yes it should be water and shock proof|
-|7|How much time you will give to me to complete this robot?|2 months|
+|1|What is the space given to this robot for charging?|Sitting chair space|
+|2|What should be the robot size?|A small dog of 1-2 months|
+|3|What will be your budget on this robot?|4000-6000|
+|4|Should the robot be shock and water proof?|Yes it should be water and shock proof|
+|5|How much time you will give to me to complete this robot?|2 months|
 
 # Problem definition version 1.2 :
 Based on the requirements of client design a walking bot which is able to interact with children and as small as possible. And cost should be around Rs.4000 and it should be maintenance free, semi automatic and it's weight should be less.
