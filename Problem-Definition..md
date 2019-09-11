@@ -4,10 +4,10 @@
 
  |Quality such as|Answer|Objective|Constraints|Functions|
    |---------------|------|---------|-----------|---------|
-   |1.Which type of walking robot you need?|Dog|✓|||
+   |1.Which type of walking robot you need?|Dog||✓||
    |2.What is the space given to this robot for charging?|Sitting chair space||✓||
    |3.What should be the robot size?|A small dog of 1-2 months||✓||
-   |4.Where you are using this robot?|In labs|✓|||
+   |4.Where you are using this robot?|In labs||✓||
    |5.How should the robot activation like voice control are something else?|App controller|||✓|
    |6.What will be your budget on this robot?|4000-6000||✓||
    |7.Should the robot be automatically are manually controlled?|Semi-automatically|||✓|
@@ -19,10 +19,8 @@
 ## 1.1 Identify users objectives:
  |Sl.no|Objectives|Answers|
  |-----|----------|-------|
- |1|Which type of walking robot you need?|Dog|
- |2|Where you are using this robot?|In labs|
- |3|How is the power cut in your area do you need any battery backup?|Yes I have more power cut I need battery backup|
- |4|Should the bot be interactive with children?|Yes it should be interactive with children|
+ |1|How is the power cut in your area do you need any battery backup?|Yes I have more power cut I need battery backup|
+ |2|Should the bot be interactive with children?|Yes it should be interactive with children|
 
 ## 1.2 Prioritize The Identified Design Objectives 
 |Objectives|Safety|User friendly|Inexpensive|Maintenance free|Score|
