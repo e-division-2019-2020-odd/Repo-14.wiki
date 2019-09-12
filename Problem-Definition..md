@@ -17,12 +17,10 @@
    |11.Should the bot be interactive with children?|Yes it should be interactive with children|✓|||
 
 ## 1.1 Identify users objectives:
- |Sl.no|Objectives|Answers|
- |-----|----------|-------|
- |1|Robot should be maintenance free or not?|Maintenance free|
- |2|Should the bot be interactive with children?|Yes it should be interactive with children|
+  * Maintenance free
+  * Interactive with children
 
-## 1.2 Prioritize The Identified Design Objectives 
+## 1.2 Prioritize The Identified Design Objectives : 
 |Objectives|Safety|User friendly|Inexpensive|Maintenance free|Score|
 |----------|------|-------------|----------|----------------|-----|
 |Safety    |x|0|0|0|0|
@@ -39,25 +37,21 @@
 # Problem definition version 1.1 :
   Based on the needs of client design a walking bot which fulfills the need of client.It should be inexpensive and children must also be able to interact with bots and control their movements.And also bots must be as small as possible.
 
-## 1.3 Identify constraints
-|SL.no|Constraints|Answers|
-|-----|-----------|-------|
-|1|Which type of walking robot you need?|Dog|
-|2|What is the space given to this robot for charging?|Sitting chair space|
-|3|What should be the robot size?|A small dog of 1-2 months|
-|4|Where are you using this robot?|In labs|
-|5|What will be your budget on this robot?|4000-5000|
-|6|Should the robot be shock and water proof?|Yes it should be water and shock proof|
-|7|How much time you will give to me to complete this robot?|2 months|
+## 1.3 Identify constraints : 
+* Dog bot
+* Sitting chair space
+* Small dog of 1-2 months
+* Labs
+* 4000-5000 budget
+* Water and shock proof
+*  Delivered in 2 months
 
 # Problem definition version 1.2 :
 Based on the requirements of client design a walking bot which is able to interact with children and as small as possible. And cost should be around Rs.4000. It should be maintenance free, semi automatic and it's weight should be less.
 
-##  1.3 Establish functions
- |Sl.no|Functions|Answers|
- |-----|---------|-------|
- |1|How should the robot activation like voice control are something else?|App controller|
- |2|Should the robot be automatically are manually controlled?|Semi-automatically
+##  1.3 Establish functions : 
+ * App controller
+ * Semi-automatically
 
 # Problem definition version 1.3 :
 Based on the requirements of client's design a walking bot which is not so expensive So that it can be affordable. It should be around Rs.4000. It should not harm the user,and easily controlled. It should be small in size so that it can be adjusted in a small place. The bot should resemble a dog of age 1-2 months. It should be maintenance free and also It should be semi automatic and it can be delivered within 2-3 months.
