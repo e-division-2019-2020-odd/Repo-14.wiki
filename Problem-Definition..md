@@ -7,7 +7,7 @@
    |1.Which type of walking robot you need?|Dog||✓||
    |2.What is the space given to this robot for charging?|Sitting chair space||✓||
    |3.What should be the robot size?|A small dog of 1-2 months||✓||
-   |4.Where you are using this robot?|In labs||✓||
+   |4.Where are you using this robot?|In labs||✓||
    |5.How should the robot activation like voice control are something else?|App controller|||✓|
    |6.What will be your budget on this robot?|4000-5000||✓||
    |7.Should the robot be automatically are manually controlled?|Semi-automatically|||✓|
@@ -45,7 +45,7 @@
 |1|Which type of walking robot you need?|Dog|
 |2|What is the space given to this robot for charging?|Sitting chair space|
 |3|What should be the robot size?|A small dog of 1-2 months|
-|4|Where you are using this robot?|In labs|
+|4|Where are you using this robot?|In labs|
 |5|What will be your budget on this robot?|4000-5000|
 |6|Should the robot be shock and water proof?|Yes it should be water and shock proof|
 |7|How much time you will give to me to complete this robot?|2 months|
