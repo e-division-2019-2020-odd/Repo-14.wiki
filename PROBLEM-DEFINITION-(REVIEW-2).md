@@ -1,5 +1,6 @@
-## CONCEPUTUAL DESIGN
-       
+# CONCEPUTUAL DESIGN
+
+ ## Problem Definition      
 Based on requirements of client design a walking bot,which is inexpensive so that it can be cost efficient.
 It should be around 4000-6000 rupees.It should be harmless and easily controlled.It should be small in size so that it can be adjusted in a small space.
 The bot should resemble a dog of age 1-2 months.It must contain backup system,free maintenance and also sense the obstacles in its way.
@@ -35,3 +36,10 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |--|--|--|--|
 ||Hand Sensing|Walking|Semi-automatic|
 |Moments|Obstacles|Neck Rotation|App Controller|
+
+## Morphological Chart
+|SL NO|Function|Mean1|Mean2|Mean3|Mean4|
+|--|--|--|--|--|--|
+|1|Walking|Wheels|DC Motor|Tracks|Chains|
+|2|Neck Rotation|spring|Gear|Servo motor|stepper motor|
+
