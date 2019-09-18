@@ -29,6 +29,9 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 # Function Tree
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOW%20CHART.png)
 
+## Glass Box
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/GLASS%20BOX%2002.png)
+
 ## Morphological Chart
 |SL NO|Function|Mean1|Mean2|Mean3|Mean4|
 |--|--|--|--|--|--|
