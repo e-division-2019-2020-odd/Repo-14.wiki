@@ -41,4 +41,8 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |--|--|--|--|--|--|
 |1|Walking|Wheels|DC Motor|Tracks|Chains|
 |2|Neck Rotation|spring|Gear|Servo motor|stepper motor|
+|3|Controlling|Remote|Button|App|Sensing|
+|4|Tail Movement|Spring|Stepper|Gear|Servo motor|
+|5|Acknowledgement|Light|Beep Sound|Voice|Light Music|
+|6|Sensor|Ultra sonic|Touch|IR|Light|
 
