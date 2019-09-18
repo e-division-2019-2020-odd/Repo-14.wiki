@@ -20,37 +20,6 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |3|Motor Sensor Data| |3|Acknowledge|
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## FUNCTIONS OF SYSTEM
 |SL NO|Functions|
 |--|--|
@@ -60,3 +29,9 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |4|Controller|
 |5|Neck Rotation|
 |6|Tail Movement|
+
+# Function Tree
+|Acknowledgement|Sensing|Motion|Control er|
+|--|--|--|--|
+||Hand Sensing|Walking|Semi-automatic|
+|Moments|Obstacles|Neck Rotation|App Controller|
