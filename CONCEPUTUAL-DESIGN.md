@@ -13,11 +13,7 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |3|Data|3|Type of product displayed|
 
 ## BLACK BOX MODEL
-|SL NO.|Inputs| |SL NO.|Outputs|
-|--|--|--|--|--|
-|1|Energy||1|Mechnical enegry|
-|2|Elecrical Material|SYSTEM|2|Function|
-|3|Motor Sensor Data| |3|Acknowledge|
+
 
 
 ## FUNCTIONS OF SYSTEM
