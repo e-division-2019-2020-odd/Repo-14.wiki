@@ -6,10 +6,57 @@ The bot should resemble a dog of age 1-2 months.It must contain backup system,fr
 It should be semi-automatic.It should be delivered within 2-3 months.
 
 ##  INPUTS AND OUTPUTS OF THE SYSTEM
-|Inputs|Outputs|
-|--|--|
-|1.Energy|1.Electrical to Mechanical|
-|2.Material|2.|
-|3.Data|3.Type of product displayed|
+|SL NO.|Inputs|Outputs|
+|--|--|--|
+|1.|Energy|1.Electrical to Mechanical|
+|2.|Material|2.|
+|3.|Data|3.Type of product displayed|
 
 ## BLACK BOX MODEL
+|SL NO.|Inputs| |SL NO.|Outputs|
+|--|--|--|--|--|
+|1|Energy| |1|Mechnical enegry|
+|2|Elecrical Material|SYSTEM|2|Function|
+|3|Motor Sensor Data| |3|Acknowledge|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## FUNCTIONS OF SYSTEM
+|Functions|
+|--|
+|1.Acknowledgement|
+|2.Sensing|
+|3.Motion/Walking|
+|4.Controller|
+|5.Neck Rotation|
+|6.Tail Movement|
