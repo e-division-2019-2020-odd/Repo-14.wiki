@@ -27,10 +27,7 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |6|Tail Movement|
 
 # Function Tree
-|Acknowledgement|Sensing|Motion|Control er|
-|--|--|--|--|
-||Hand Sensing|Walking|Semi-automatic|
-|Moments|Obstacles|Neck Rotation|App Controller|
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOW%20CHART.png)
 
 ## Morphological Chart
 |SL NO|Function|Mean1|Mean2|Mean3|Mean4|
