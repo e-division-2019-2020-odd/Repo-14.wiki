@@ -1,4 +1,3 @@
-# CONCEPUTUAL DESIGN
 
  ## Problem Definition      
 Based on requirements of client design a walking bot,which is inexpensive so that it can be cost efficient.
