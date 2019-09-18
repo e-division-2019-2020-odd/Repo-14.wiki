@@ -13,7 +13,7 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |3|Data|3|Type of product displayed|
 
 ## BLACK BOX MODEL
-
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/BLACK%20BOX.png)
 
 
 ## FUNCTIONS OF SYSTEM
