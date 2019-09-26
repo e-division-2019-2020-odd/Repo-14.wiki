@@ -42,3 +42,4 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |5|Acknowledgement|Light|Beep Sound|Voice|Light Music|
 |6|Sensor|Ultra sonic|Touch|IR|Light|
 
+![](github.pdf)
