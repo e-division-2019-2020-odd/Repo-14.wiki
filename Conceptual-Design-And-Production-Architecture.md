@@ -56,6 +56,19 @@ The best concept selected is DESIGN IDEA 3
 
 ### System Interaction details table :
 ||Interaction|S2|S3|
-|S1|Data|Yes|Yes|
-||Energy|Yes|Yes|
+|---|---|---|---|
+||Data|Yes|Yes|
+|S1|Energy|Yes|Yes|
+||Material|No|No|
+
+||Interaction|S1|S3|
+|---|---|---|---|
+||Data|No|Yes|
+|S2|Energy|No|Yes|
+||Material|No|No|
+
+||Interaction|S1|S2|
+|---|---|---|---|
+||Data|No|No|
+|S3|Energy|No|No|
 ||Material|No|No|
