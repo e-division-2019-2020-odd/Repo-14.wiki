@@ -50,3 +50,12 @@ The best concept selected is DESIGN IDEA 3
 ||Safety|-6|The connections will be damaged, if any part gets displaced.|
 
 ### Identified list of Sub-systems : 
+1. Sensing obstacle
+2. Walking
+3. Tail movement
+
+### System Interaction details table :
+||Interaction|S2|S3|
+|S1|Data|Yes|Yes|
+||Energy|Yes|Yes|
+||Material|No|No|
