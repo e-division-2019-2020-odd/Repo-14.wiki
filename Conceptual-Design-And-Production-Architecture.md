@@ -48,3 +48,5 @@ The best concept selected is DESIGN IDEA 3
 ||Maintenance|16|Easy to install and remove the parts.|
 ||Inexpensive|0|Same as our datum.|
 ||Safety|-6|The connections will be damaged, if any part gets displaced.|
+
+### Identified list of Sub-systems : 
