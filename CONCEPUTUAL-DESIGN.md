@@ -30,7 +30,7 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOW%20CHART.png)
 
 ## GLASS BOX
-![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/GLASS%20BOX%2002.png)
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190929-WA0014.jpg)
 
 ## MORPHOLOGICAL CHART
 |SL NO|Function|Mean 1|Mean 2|Mean 3|Mean 4|
