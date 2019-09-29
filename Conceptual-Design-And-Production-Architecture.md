@@ -49,6 +49,9 @@ The best concept selected is DESIGN IDEA 3
 ||Inexpensive|0|Same as our datum.|
 ||Safety|-6|The connections will be damaged, if any part gets displaced.|
 
+### Clustering of subsystems
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190929-WA0015.jpg)
+
 ### Identified list of Sub-systems : 
 1. Sensing obstacle
 2. Walking
