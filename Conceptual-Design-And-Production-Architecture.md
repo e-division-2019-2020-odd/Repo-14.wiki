@@ -1,11 +1,11 @@
-### Prioritised Objectives : 
+### Prioritized Objectives : 
 1. User Friendly 
 2. Maintenance free
 3. Inexpensive 
 4. Safety 
 
-### Assign Weightage for the Stated Objectives : 
-|Sl.No|Objectives|Weightage|
+### Assign Weight-age for the Stated Objectives : 
+|Sl.No|Objectives|Weight-age|
 |---|---|--|
 |1.|User friendly| 9|
 |2.|Maintenance free| 8|
@@ -37,11 +37,11 @@ The best concept selected is DESIGN IDEA 3
 ||Inexpensive||Datum.|
 ||Safety||Datum.|
 |3.|User friendly|9|Maintenance is free.|
-||Maintenance|-8|Display units cannot be dismantaled  easily.|
+||Maintenance|-8|Display units cannot be dismantled  easily.|
 ||Inexpensive|7|Foam sheets are used so it is inexpensive.|
 ||Safety|12|It is made up of foam sheets, so the parts will not be detached.|
 |4.|User friendly|-18|It is not easy to use by the users.|
-||Maintenance|8|The battery is fixed outside the body, we can remove can remove it easily.| 
+||Maintenance|8|The battery is fixed outside the body, we can remove it easily.| 
 ||Inexpensive|-7|Equipment's used are costly.|
 ||Safety|0|Same as our datum.|
 |5.|User friendly|-9|Mechanism is complicated to understand.|
@@ -60,6 +60,8 @@ The best concept selected is DESIGN IDEA 3
 ||Data|Yes|Yes|
 |S1|Energy|Yes|Yes|
 ||Material|No|No|
+ 
+There is exchange of power between subsystem 1 and 2
 
 ||Interaction|S1|S3|
 |---|---|---|---|
