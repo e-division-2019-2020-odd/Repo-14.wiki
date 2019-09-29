@@ -43,3 +43,5 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |6|Sensor|Ultra sonic|Touch|IR|Light|
 
 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/umeshmg-patch-1-1/IMG-20190926-WA0074.jpg)
+
