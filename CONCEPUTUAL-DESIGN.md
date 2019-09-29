@@ -51,3 +51,4 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/umeshmg-patch-1-1/IMG-20190926-WA0076.jpg)
 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/mu%20modle_1(2).jpg)
