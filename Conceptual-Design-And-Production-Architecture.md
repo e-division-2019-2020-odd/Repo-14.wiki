@@ -61,8 +61,6 @@ The best concept selected is DESIGN IDEA 3
 |S1|Energy|Yes|Yes|
 ||Material|No|No|
  
-There is exchange of power between subsystem 1 and 2
-
 ||Interaction|S1|S3|
 |---|---|---|---|
 ||Data|No|Yes|
