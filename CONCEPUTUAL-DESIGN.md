@@ -26,13 +26,13 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |5|Neck Rotation|
 |6|Tail Movement|
 
-# Function Tree
+# FUNCTION TREE
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOW%20CHART.png)
 
-## Glass Box
+# GLASS BOX
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/GLASS%20BOX%2002.png)
 
-## Morphological Chart
+# MORPHOLOGICAL CHART
 |SL NO|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|--|
 |1|Walking|Wheels|DC Motor|Tracks|Chains|
@@ -42,6 +42,7 @@ It should be semi-automatic.It should be delivered within 2-3 months.
 |5|Acknowledgement|Light|Beep Sound|Voice|Light Music|
 |6|Sensor|Ultra sonic|Touch|IR|Light|
 
+# DESIGNS
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/umeshmg-patch-1-1/IMG-20190926-WA0074.jpg)
 
