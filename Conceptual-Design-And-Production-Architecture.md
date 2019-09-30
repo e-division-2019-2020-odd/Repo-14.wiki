@@ -58,7 +58,7 @@ The best concept selected is DESIGN IDEA 3
 3. Tail movement
 
 ### Funtion tree VS Component Hierarchy :
-
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190930-WA0011.jpg)
 
 
 ### System Interaction details table :
