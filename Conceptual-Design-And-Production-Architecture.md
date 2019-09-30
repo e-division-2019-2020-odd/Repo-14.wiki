@@ -57,6 +57,10 @@ The best concept selected is DESIGN IDEA 3
 2. Walking
 3. Tail movement
 
+### Funtion tree VS Component Hierarchy :
+
+
+
 ### System Interaction details table :
 ||Interaction|S2|S3|
 |---|---|---|---|
