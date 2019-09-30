@@ -53,29 +53,49 @@ The best concept selected is DESIGN IDEA 3
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190929-WA0015.jpg)
 
 ### Identified list of Sub-systems : 
-1. Sensing obstacle
-2. Walking
-3. Tail movement
+1. Head of Bot
+2. Body of Bot 
+3. Tail part
+4. Left legs
+5. Right legs
 
 ### Funtion tree VS Component Hierarchy :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190930-WA0011.jpg)
 
 
 ### System Interaction details table :
-||Interaction|S2|S3|
-|---|---|---|---|
-||Data|Yes|Yes|
-|S1|Energy|Yes|Yes|
-||Material|No|No|
- 
-||Interaction|S1|S3|
-|---|---|---|---|
-||Data|No|Yes|
-|S2|Energy|No|Yes|
-||Material|No|No|
 
-||Interaction|S1|S2|
-|---|---|---|---|
-||Data|No|No|
-|S3|Energy|No|No|
-||Material|No|No|
+||Interaction|S2|S3|S4|S5|
+|---|---|---|---|---|---|
+||Data|Yes|No|Yes|Yes|
+|S1|Energy|No|No|No|No|
+||Material|No|No|No|No|
+||Spatial arrangement|Yes|No|No|No|
+ 
+||Interaction|S1|S3|S4|S5|
+|---|---|---|---|---|---|
+||Data|Yes|Yes|Yes|Yes|
+|S2|Energy|Yes|Yes|Yes|Yes|
+||Material|No|No|No|No|
+||Spatial arrangement|Yes|No|Yes|Yes|
+
+||Interaction|S1|S2|S4|S5|
+|---|---|---|---|---|---|
+||Data|No|No|No|No|
+|S3|Energy|No|No|No|No|
+||Material|No|No|No|No|
+||Spatial arrangement|No|Yes|No|No|
+
+||Interaction|S1|S2|S3|S5|
+|---|---|---|---|---|---|
+||Data|No|Yes|No|Yes|
+|S4|Energy|-|No|No|No|
+||Material|No|No|No|NO|
+||Spatial arrangement|Yes|Yes|No|No|
+
+||Interaction|S1|S2|S3|S4|
+|---|---|---|---|---|---|
+||Data|No|Yes|No|Yes|
+|S5|Energy|No|No|No|No|
+||Material|No|No|No|No|
+||Spatial arrangement|No|Yes|No|No|
