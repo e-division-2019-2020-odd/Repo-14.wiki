@@ -15,7 +15,7 @@
 ### PUGH Chart : 
 |Objectives|Design idea 1|Design idea 2|Design idea 3|Design idea 4|Design idea 5|
 |---|---|---|---|---|---|
-|Unfriendly|+|Datum|+|--|-|
+|User friendly|+|Datum|+|--|-|
 |Maintenance|--|Datum|-|+|++|
 |Inexpensive|--|Datum|+|-|0|
 |Safety|++|Datum|++|0|-|
