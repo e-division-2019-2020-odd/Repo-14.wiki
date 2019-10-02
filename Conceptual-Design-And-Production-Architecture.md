@@ -73,9 +73,9 @@ The best concept selected is DESIGN IDEA 3
 ||Data|Yes|No|No|No|
 |S1|Energy|No|No|No|No|
 ||Material|No|No|No|No|
-||Spatial arrangement|No|Yes|No|No|
+||Spatial arrangement|Yes|No|No|No|
 
-In the body part we have sensors, inside eye so data is exchanged between subsystem 2. There is no transfer of energy from subsystem 1. No material is exchanged. There is consumption of space between head part,tail part and body part while movement. 
+In the body part we have sensors, inside eye so data is exchanged between subsystem 2. There is no transfer of energy from subsystem 1. No material is exchanged. There is consumption of space between head part and body part. 
  
 ||Interaction|S1|S3|S4|S5|
 |---|---|---|---|---|---|
