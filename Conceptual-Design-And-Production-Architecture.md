@@ -73,18 +73,18 @@ The best concept selected is DESIGN IDEA 3
 ||Data|Yes|No|No|No|
 |S1|Energy|No|No|No|No|
 ||Material|No|No|No|No|
-||Spatial arrangement|Yes|Yes|No|No|
+||Spatial arrangement|No|Yes|No|No|
 
 In the body part we have sensors, inside eye so data is exchanged between subsystem 2. There is no transfer of energy from subsystem 1. No material is exchanged. There is consumption of space between head part,tail part and body part while movement. 
  
 ||Interaction|S1|S3|S4|S5|
 |---|---|---|---|---|---|
-||Data|Yes|Yes|Yes|Yes|
+||Data|Yes|Yes|Yes|No|
 |S2|Energy|Yes|Yes|Yes|Yes|
 ||Material|No|No|No|No|
-||Spatial arrangement|Yes|No|Yes|Yes|
+||Spatial arrangement|Yes|Yes|Yes|No|
 
-As there is a battery at basement of body there is power supply to all other subsystems and also data transfer because of Arduino board. No material exchange between subsystems. There is space consumption while moving between subsystems.
+As there is a battery at basement of body there is power supply to all other subsystems and also data transfer because of Arduino board. No material exchange between subsystems. There is space consumption while moving between subsystems except fifth subsystem.
 
 
 ||Interaction|S1|S2|S4|S5|
@@ -99,16 +99,18 @@ No data and material exchange between third and remaining subsystems. No power s
 ||Interaction|S1|S2|S3|S5|
 |---|---|---|---|---|---|
 ||Data|No|No|No|No|
-|S4|Energy|No|No|No|No|
-||Material|No|No|No|NO|
-||Spatial arrangement|Yes|Yes|No|No|
+|S4|Energy|No|No|No|Yes|
+||Material|No|No|No|No|
+||Spatial arrangement|No|Yes|No|No|
 
-No exchange of neither data nor material nor energy. Only spacial arrangement between body part. 
+No exchange of neither data nor material. Spacial arrangement between body part and right fore limb and left hind limb and also  transfer of energy takes place.   
 
 ||Interaction|S1|S2|S3|S4|
 |---|---|---|---|---|---|
 ||Data|No|No|No|No|
 |S5|Energy|No|No|No|No|
 ||Material|No|No|No|No|
-||Spatial arrangement|No|Yes|No|No|
+||Spatial arrangement|No|No|No|Yes|
+
+There is neither exchange of data nor energy nor material and spacial arrangement is involved in subsystem four and five.  
 
