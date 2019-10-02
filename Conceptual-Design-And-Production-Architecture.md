@@ -59,8 +59,8 @@ The best concept selected is DESIGN IDEA 3
 1. Head of Bot
 2. Body of Bot 
 3. Tail part
-4. Left legs
-5. Right legs
+4. Right front leg and left back leg
+5. Right back leg and left front leg
 
 ### Funtion tree VS Component Hierarchy :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190930-WA0011.jpg)
@@ -73,7 +73,9 @@ The best concept selected is DESIGN IDEA 3
 ||Data|Yes|No|Yes|Yes|
 |S1|Energy|No|No|No|No|
 ||Material|No|No|No|No|
-||Spatial arrangement|Yes|No|No|No|
+||Spatial arrangement|Yes|Yes|No|No|
+
+In the body part we have sensors, inside eye so data is exchanged between subsystems. There is no transfer of energy from subsystem 1. No material is exchanged. There is consumption of space between head part,tail part and body part while movement. 
  
 ||Interaction|S1|S3|S4|S5|
 |---|---|---|---|---|---|
@@ -82,6 +84,9 @@ The best concept selected is DESIGN IDEA 3
 ||Material|No|No|No|No|
 ||Spatial arrangement|Yes|No|Yes|Yes|
 
+As there is a battery at basement of body there is power supply to all other subsystems and also data transfer because of Arduino board. No material exchange between subsystems. There is space consumption while moving between subsystems.
+
+
 ||Interaction|S1|S2|S4|S5|
 |---|---|---|---|---|---|
 ||Data|No|No|No|No|
@@ -89,16 +94,21 @@ The best concept selected is DESIGN IDEA 3
 ||Material|No|No|No|No|
 ||Spatial arrangement|No|Yes|No|No|
 
+No data and material exchange between third and remaining subsystems. No power supply as the battery is present in body part. Only in between body and tail part there is spatial arrangement during  motion.
+
 ||Interaction|S1|S2|S3|S5|
 |---|---|---|---|---|---|
-||Data|No|Yes|No|Yes|
-|S4|Energy|-|No|No|No|
+||Data|No|No|No|No|
+|S4|Energy|No|No|No|No|
 ||Material|No|No|No|NO|
 ||Spatial arrangement|Yes|Yes|No|No|
 
+No exchange of neither data nor material nor energy. Only spacial arrangement between body part. 
+
 ||Interaction|S1|S2|S3|S4|
 |---|---|---|---|---|---|
-||Data|No|Yes|No|Yes|
+||Data|No|No|No|No|
 |S5|Energy|No|No|No|No|
 ||Material|No|No|No|No|
 ||Spatial arrangement|No|Yes|No|No|
+
