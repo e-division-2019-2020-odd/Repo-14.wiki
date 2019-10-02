@@ -59,8 +59,8 @@ The best concept selected is DESIGN IDEA 3
 1. Head of Bot
 2. Body of Bot 
 3. Tail part
-4. Right front leg and left back leg
-5. Right back leg and left front leg
+4. Right fore limb and left hind limb
+5. Right hind limb and left fore limb
 
 ### Funtion tree VS Component Hierarchy :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190930-WA0011.jpg)
@@ -70,12 +70,12 @@ The best concept selected is DESIGN IDEA 3
 
 ||Interaction|S2|S3|S4|S5|
 |---|---|---|---|---|---|
-||Data|Yes|No|Yes|Yes|
+||Data|Yes|No|No|No|
 |S1|Energy|No|No|No|No|
 ||Material|No|No|No|No|
 ||Spatial arrangement|Yes|Yes|No|No|
 
-In the body part we have sensors, inside eye so data is exchanged between subsystems. There is no transfer of energy from subsystem 1. No material is exchanged. There is consumption of space between head part,tail part and body part while movement. 
+In the body part we have sensors, inside eye so data is exchanged between subsystem 2. There is no transfer of energy from subsystem 1. No material is exchanged. There is consumption of space between head part,tail part and body part while movement. 
  
 ||Interaction|S1|S3|S4|S5|
 |---|---|---|---|---|---|
