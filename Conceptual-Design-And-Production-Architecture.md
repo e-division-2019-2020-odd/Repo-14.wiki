@@ -49,7 +49,8 @@ The best concept selected is DESIGN IDEA 3
 ||Inexpensive|0|Same as our datum.|
 ||Safety|-6|The connections will be damaged, if any part gets displaced.|
 
-### Selected design
+### Selected design :
+design 3
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/mu%20modle_1(2).jpg)
 
 ### Clustering of subsystems
