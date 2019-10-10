@@ -72,7 +72,7 @@ design 3
 ||Interaction|S2|S3|S4|S5|
 |---|---|---|---|---|---|
 ||Data|Yes|No|No|No|
-|S1|Energy|No|No|No|No|
+|S1|Energy|Yes|No|No|No|
 ||Material|No|No|No|No|
 ||Spatial arrangement|Yes|No|No|No|
 
@@ -90,8 +90,8 @@ As there is a battery at basement of body there is power supply to all other sub
 
 ||Interaction|S1|S2|S4|S5|
 |---|---|---|---|---|---|
-||Data|No|No|No|No|
-|S3|Energy|No|No|No|No|
+||Data|No|Yes|No|No|
+|S3|Energy|No|Yes|No|No|
 ||Material|No|No|No|No|
 ||Spatial arrangement|No|Yes|No|No|
 
@@ -100,7 +100,7 @@ No data and material exchange between third and remaining subsystems. No power s
 ||Interaction|S1|S2|S3|S5|
 |---|---|---|---|---|---|
 ||Data|No|No|No|No|
-|S4|Energy|No|No|No|Yes|
+|S4|Energy|No|Yes|No|Yes|
 ||Material|No|No|No|No|
 ||Spatial arrangement|No|Yes|No|No|
 
@@ -109,7 +109,7 @@ No exchange of neither data nor material. Spacial arrangement between body part 
 ||Interaction|S1|S2|S3|S4|
 |---|---|---|---|---|---|
 ||Data|No|No|No|No|
-|S5|Energy|No|No|No|No|
+|S5|Energy|No|Yes|No|No|
 ||Material|No|No|No|No|
 ||Spatial arrangement|No|No|No|Yes|
 
