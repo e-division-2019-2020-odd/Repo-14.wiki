@@ -60,8 +60,8 @@ design 3
 1. Head of Bot
 2. Body of Bot 
 3. Tail part
-4. Right fore limb and left hind limb
-5. Right hind limb and left fore limb
+4. Right legs
+5. Left legs 
 
 ### Funtion tree VS Component Hierarchy :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/IMG-20190930-WA0011.jpg)
