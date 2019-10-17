@@ -10,7 +10,8 @@
 |7.|Bread board|Bread board||1|-|
 |8.|Relay|Relay||2|-|
 
-### Flow Chart : 
+### Flow Chart :
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flowchart_body_sub-system.png) 
 
 ### 3D-Model of the Sub-System :
 
