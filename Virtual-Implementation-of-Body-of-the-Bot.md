@@ -1,0 +1,13 @@
+### Bill of Materials :
+|Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication proces if needed|
+|---|---|---|---|---|---|
+|1.|Body|Foam sheet|High tensile strength 10x10x10|1|Cutting,Bending|
+|2.||Metal sheet|High tensile strength 22x14x9|1|Cutting,Bending|
+|3.|Micro-controller|Arduino Board|AT2560|1|-|
+|4.|DC Motor|DC Motor|30 rpm|2|-|
+|5.|Stepper Motor|Stepper Motor||2|-|
+|6.|Battery|Battery|12V|1|-|
+|7.|Bread board|Bread board||1|-|
+|8.|Relay|Relay||2|-|
+
+### Flow Chart : 
