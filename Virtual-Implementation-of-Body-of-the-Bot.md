@@ -26,9 +26,7 @@
 ###Bill of Matterials:
 
 |sl.no|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
-
-|---|---|---|---|---|
-
+|---|---|---|---|---|---|
 |1.|Tail|Foam sheet|High tensile strength 9x9x6|1|Cutting,Bending|
 |2.|Stepper motor|-|-|-|
 
@@ -36,3 +34,4 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flowchart.png)
 ###Circuit Diagram
 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/Circuit_daigram.png)
