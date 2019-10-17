@@ -33,5 +33,3 @@
 ###Flow Chart
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flowchart.png)
 ###Circuit Diagram
-
-![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/Circuit_daigram.png)
