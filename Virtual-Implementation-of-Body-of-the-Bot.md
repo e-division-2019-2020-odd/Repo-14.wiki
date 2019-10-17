@@ -16,4 +16,4 @@
 ### 3D-Model of the Sub-System :
 
 ### Circuit diagram : 
-https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/1.jpg
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/1.jpg)
