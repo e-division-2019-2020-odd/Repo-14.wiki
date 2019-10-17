@@ -15,6 +15,8 @@
 
 ### 3D-Model of the Sub-System :
 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/body_of_the_bot.ipt)
+
 ### Circuit diagram : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/1.jpg)
 
