@@ -46,6 +46,8 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/CD.png)
 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/tail%202.bmp)
+
 ### Name : Malatesh kesari
 ### Roll No : 530
 ### Subsystem : Head of the body
