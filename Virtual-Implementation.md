@@ -46,7 +46,10 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/CD.png)
 
+#3D MODEL
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/tail%202.bmp)
+
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/tail.bmp)
 
 ### Name : Malatesh kesari
 ### Roll No : 530
