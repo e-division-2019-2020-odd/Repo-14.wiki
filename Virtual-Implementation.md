@@ -1,3 +1,7 @@
+### Name : Sushmita Goudar
+### Roll Number : 542
+### Sub-system : Body of the bot
+
 ### Bill of Materials :
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |---|---|---|---|---|---|
@@ -24,6 +28,10 @@
 
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/2.png)
+
+### Name : Sneha Shet 
+### Roll Number : 549
+### Sub-system : Tail of the Bot
 
 # Bill of Materials:
 
