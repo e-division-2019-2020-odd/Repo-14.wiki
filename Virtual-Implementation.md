@@ -33,36 +33,38 @@
 ### Roll Number : 549
 ### Sub-system : Tail of the Bot
 
-# Bill of Materials:
+### Bill of Materials:
 
 |sl.no|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |---|---|---|---|---|---|
 |1.|Tail|Foam sheet|High tensile strength 9x9x6|1|Cutting,Bending|
 |2.|Stepper motor|-|-|-|
 
-#  Flow Chart:
+### Flow Chart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flowchart.png)
-# Circuit Diagram:
+
+
+### Circuit Diagram:
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/CD.png)
 
-#3D MODEL
+### 3D-Model : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/tail%202.bmp)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/tail.bmp)
 
 ### Name : Malatesh kesari
-### Roll No : 530
-### Subsystem : Head of the body
+### Roll Number : 530
+### Sub-system : Head of the body
 
 
-## 3D model
+### 3D model : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/head.bmp)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/head2.bmp)
 
 
-## bill of matreials
+### Bill of matreials : 
 |SL NO|part name|material with which the part is made up of|description about part|quantity requried|fabriction process if needed
 |--|--|--|--|--|--|
 |1|ultrasonic sensor|-|(45*20*15)mm|1|-|
@@ -71,15 +73,15 @@
 |4|micro controller|aurdino mega|AT 2560|1|-|
 
 
-## eletronic circuit diagram
-## flow chart
+### Electronic circuit diagram : 
+### Flow chart : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flow%20chart.png)
 
-### NAME: ADARSH PARASHETTI
-###  ROLL NO.:562
-###  SUB-SYSTEM:LEGS OF THE BOT
+### Name: Adarsh Parashetti
+### Roll NO.:562
+###  Sub-system :Legs of the Bot
 
- ### Bill of materials:
+### Bill of materials :
  
 |Sl.No|Part Name|Material from which the part is made|Description about part|Quantity required|Fabrication process if needed|
  |---|---|---|---|---|---|
@@ -87,10 +89,10 @@
 |2|DC Geared Motor|-|30 RPM|2|-|
 |3|Micro Controller|Arduino Mega|AT 2560|1|-|
 
-###  Circuit Diagram:
+###  Circuit Diagram :
 ![](https://www.bc-robotics.com/wp-content/uploads/2016/09/dcmotor-tutorial_bb.jpg)
 
-### 3D-Modelling:
+### 3D-Modelling :
 ### part 1:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_1.PNG?raw=true)
 ### part 2:
@@ -100,17 +102,17 @@
 ### part 4:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_4.PNG?raw=true)
 
-### FlowChart:
+### FlowChart :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOWCHART.PNG?raw=true)
 
-### Arduino Code:
+### Arduino Code :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/Arduino_Code.PNG?raw=true)
 
-### NAME: umesh chandra mg
-###  ROLL NO.:504
-###  SUB-SYSTEM:left LEGS OF THE BOT
+### Name: Umesh Chandra MG
+### Roll Number:504
+### Sub-system:Left Leg of the Bot
 
- ### Bill of materials:
+### Bill of materials :
  
 |Sl.No|Part Name|Material from which the part is made|Description about part|Quantity required|Fabrication process if needed|
  |---|---|---|---|---|---|
@@ -118,10 +120,10 @@
 |2|DC Geared Motor|-|30 RPM|2|-|
 |3|Micro Controller|Arduino Mega|AT 2560|1|-|
 
-###  Circuit Diagram:
+### Circuit Diagram :
 ![](https://www.bc-robotics.com/wp-content/uploads/2016/09/dcmotor-tutorial_bb.jpg)
 
-### 3D-Modelling:
+### 3D-Modelling :
 
 
 ### part 1:
