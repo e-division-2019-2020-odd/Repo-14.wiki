@@ -59,6 +59,7 @@
 ## 3D model
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/head.bmp)
 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/head2.bmp)
 
 
 ## bill of matreials
