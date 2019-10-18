@@ -105,3 +105,34 @@
 
 ### Arduino Code:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/Arduino_Code.PNG?raw=true)
+
+### NAME: umesh chandra mg
+###  ROLL NO.:504
+###  SUB-SYSTEM:left LEGS OF THE BOT
+
+ ### Bill of materials:
+ 
+|Sl.No|Part Name|Material from which the part is made|Description about part|Quantity required|Fabrication process if needed|
+ |---|---|---|---|---|---|
+ |1|Legs|Metal Sheet|Tough, high strength 14x3x0.3|2|Cutting and bending|
+|2|DC Geared Motor|-|30 RPM|2|-|
+|3|Micro Controller|Arduino Mega|AT 2560|1|-|
+
+###  Circuit Diagram:
+![](https://www.bc-robotics.com/wp-content/uploads/2016/09/dcmotor-tutorial_bb.jpg)
+
+### 3D-Modelling:
+
+
+### part 1:
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_3.PNG?raw=true)
+### part 2:
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_2.PNG?raw=true)
+### part 3:
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_2.PNG?raw=true)
+### part 4:
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_1.PNG?raw=true)
+### FlowChart:
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOWCHART.PNG?raw=true)
+
+
