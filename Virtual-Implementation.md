@@ -83,12 +83,15 @@
 ###  Circuit Diagram:
 ![](https://www.bc-robotics.com/wp-content/uploads/2016/09/dcmotor-tutorial_bb.jpg)
 
-3D-Modelling:
-part 1:
+### 3D-Modelling:
+### part 1:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_1.PNG?raw=true)
-part 2:
+### part 2:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_2.PNG?raw=true)
-part 3:
+### part 3:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_3.PNG?raw=true)
-part 4:
+### part 4:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_4.PNG?raw=true)
+
+### FlowChart:
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOWCHART.PNG?raw=true)
