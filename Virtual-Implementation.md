@@ -67,3 +67,18 @@
 ## eletronic circuit diagram
 ## flow chart
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flow%20chart.png)
+
+### NAME: ADARSH PARASHETTI
+###  ROLL NO.:562
+###  SUB-SYSTEM:LEGS OF THE BOT
+
+ ### Bill of materials:
+ 
+|Sl.No|Part Name|Material from which the part is made|Description about part|Quantity required|Fabrication process if needed|
+ |---|---|---|---|---|---|
+ |1|Legs|Metal Sheet|Tough, high strength 14x3x0.3|2|Cutting and bending|
+|2|DC Geared Motor|-|30 RPM|2|-|
+|3|Micro Controller|Arduino Mega|AT 2560|1|-|
+
+###  Circuit Diagram:
+![](https://www.bc-robotics.com/wp-content/uploads/2016/09/dcmotor-tutorial_bb.jpg)
