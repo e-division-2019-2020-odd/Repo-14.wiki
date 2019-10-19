@@ -83,6 +83,9 @@
 
 
 ### Electronic circuit diagram : 
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-19%20at%204.30.39%20PM.jpeg)
+
+
 ### Flow chart : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flow%20chart.png)
 ### Program :
