@@ -67,25 +67,25 @@
 ### Sub-system : Head of the body
 
 
-### 3D model : 
+### 3D Model : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/head.bmp)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/head2.bmp)
 
 
 ### Bill of matreials : 
-|SL NO|part name|material with which the part is made up of|description about part|quantity requried|fabriction process if needed
+|SL NO|Part name|Material with which the part is made up of|Description about part|Quantity requried|Fabriction process if needed
 |--|--|--|--|--|--|
-|1|ultrasonic sensor|-|(45*20*15)mm|1|-|
-|2|head|foam sheet|(10*10*10)cm|1|cutting bending|
-|3|stepper motor|-|5v|1|-|
-|4|micro controller|aurdino mega|AT 2560|1|-|
+|1|Ultrasonic sensor|-|(45*20*15)mm|1|-|
+|2|Head|Foam sheet|(10*10*10)cm|1|Cutting bending|
+|3|Stepper motor|-|5v|1|-|
+|4|Sicro controller|Aurdino mega|AT 2560|1|-|
 
 
 ### Electronic circuit diagram : 
 ### Flow chart : 
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/flow%20chart.png)
-### program :
+### Program :
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-19%20at%209.45.59%20AM.jpeg)
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/WhatsApp%20Image%202019-10-19%20at%209.45.59%20AM%20(1).jpeg)
 
