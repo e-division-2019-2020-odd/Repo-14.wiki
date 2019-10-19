@@ -148,5 +148,7 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/part_1.PNG?raw=true)
 ### FlowChart:
 ![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/FLOWCHART.PNG?raw=true)
+### Arduino Code :
+![](https://github.com/e-division-2019-2020-odd/Repo-14/blob/master/Arduino_Code.PNG?raw=true)
 
 
