@@ -10,7 +10,7 @@
 |3.|Micro-controller|Arduino Board|AT2560|1|-|
 |4.|DC Motor|DC Motor|30 rpm|2|-|
 |5.|Stepper Motor|Stepper Motor|5v|2|-|
-|6.|Battery|Battery|12V 30rpm|1|-|
+|6.|Battery|Battery|12V|1|-|
 |7.|Bread board|Bread board||1|-|
 |8.|Relay|Relay||2|-|
 
