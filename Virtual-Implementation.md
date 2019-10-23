@@ -108,10 +108,8 @@
 ![](https://www.bc-robotics.com/wp-content/uploads/2016/09/dcmotor-tutorial_bb.jpg)
 
 ### 3D-Modelling :
- ![](github.com/e-division-2019-2020-odd/Repo-14/blob/master/view1.PNG?raw=true)
-
+![](github.com/e-division-2019-2020-odd/Repo-14/blob/master/view1.PNG?raw=true)
 ![](//github.com/e-division-2019-2020-odd/Repo-14/blob/master/view2.PNG?raw=true)
-
 ![](//github.com/e-division-2019-2020-odd/Repo-14/blob/master/view3PNG.PNG?raw=true)
 
 ### FlowChart :
