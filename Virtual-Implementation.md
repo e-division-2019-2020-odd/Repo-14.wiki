@@ -6,7 +6,7 @@
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |---|---|---|---|---|---|
 |1.|Body|Foam sheet|High tensile strength 10x10x10|1|Cutting,Bending|
-|2.||Metal sheet|High tensile strength 22x14x9|1|Cutting,Bending|
+|2.||foam sheet|High tensile strength 22x14x9|1|Cutting,Bending|
 |3.|Micro-controller|Arduino Board|AT2560|1|-|
 |4.|DC Motor|DC Motor|30 rpm|2|-|
 |5.|Stepper Motor|Stepper Motor|5v|2|-|
@@ -100,7 +100,7 @@
  
 |Sl.No|Part Name|Material from which the part is made|Description about part|Quantity required|Fabrication process if needed|
  |---|---|---|---|---|---|
- |1|Legs|Metal Sheet|Tough, high strength 14x1x0.5|2|Cutting and bending|
+ |1|Legs|foam Sheet|Tough, high strength 14x1x0.5|2|Cutting and bending|
 |2|DC Geared Motor|-|30 RPM|2|-|
 |3|Micro Controller|Arduino Mega|AT 2560|1|-|
 
@@ -125,7 +125,7 @@
  
 |Sl.No|Part Name|Material from which the part is made|Description about part|Quantity required|Fabrication process if needed|
  |---|---|---|---|---|---|
- |1|Legs|Metal Sheet|Tough, high strength 14x3x0.3|2|Cutting and bending|
+ |1|Legs|foam Sheet|Tough, high strength 14x3x0.3|2|Cutting and bending|
 |2|DC Geared Motor|-|30 RPM|2|-|
 |3|Micro Controller|Arduino Mega|AT 2560|1|-|
 
